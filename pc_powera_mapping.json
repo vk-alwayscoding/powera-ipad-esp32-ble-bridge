@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "device": {
+    "vendor_id": 8406,
+    "product_id": 16412,
+    "name": "PowerA OPS v1 Fortnite / LBJ1579A"
+  },
+  "axes": {
+    "lx": {
+      "offset": 1,
+      "format": "u16le",
+      "invert": false
+    },
+    "ly": {
+      "offset": 3,
+      "format": "u16le",
+      "invert": false
+    },
+    "rx": {
+      "offset": 5,
+      "format": "u16le",
+      "invert": false
+    },
+    "ry": {
+      "offset": 7,
+      "format": "u16le",
+      "invert": false
+    }
+  },
+  "triggers": {
+    "lt": {
+      "offset": 9,
+      "format": "u8"
+    },
+    "rt": {
+      "offset": 10,
+      "format": "u8"
+    }
+  },
+  "buttons": {
+    "a": {
+      "kind": "bit",
+      "offset": 14,
+      "mask": 1,
+      "active_high": true,
+      "packet_bit": 0
+    },
+    "b": {
+      "kind": "bit",
+      "offset": 14,
+      "mask": 2,
+      "active_high": true,
+      "packet_bit": 1
+    },
+    "x": {
+      "kind": "bit",
+      "offset": 14,
+      "mask": 8,
+      "active_high": true,
+      "packet_bit": 2
+    },
+    "y": {
+      "kind": "bit",
+      "offset": 14,
+      "mask": 16,
+      "active_high": true,
+      "packet_bit": 3
+    },
+    "lb": {
+      "kind": "bit",
+      "offset": 14,
+      "mask": 64,
+      "active_high": true,
+      "packet_bit": 4
+    },
+    "rb": {
+      "kind": "bit",
+      "offset": 14,
+      "mask": 128,
+      "active_high": true,
+      "packet_bit": 5
+    },
+    "select": {
+      "kind": "bit",
+      "offset": 15,
+      "mask": 4,
+      "active_high": true,
+      "packet_bit": 6
+    },
+    "start": {
+      "kind": "bit",
+      "offset": 15,
+      "mask": 8,
+      "active_high": true,
+      "packet_bit": 7
+    },
+    "ls": {
+      "kind": "bit",
+      "offset": 15,
+      "mask": 32,
+      "active_high": true,
+      "packet_bit": 8
+    },
+    "rs": {
+      "kind": "bit",
+      "offset": 15,
+      "mask": 64,
+      "active_high": true,
+      "packet_bit": 9
+    }
+  },
+  "dpad": {
+    "up": {
+      "kind": "bit",
+      "offset": 13,
+      "mask": 1,
+      "active_high": true
+    },
+    "right": {
+      "kind": "value",
+      "offset": 13,
+      "released": 0,
+      "pressed": 3
+    },
+    "down": {
+      "kind": "value",
+      "offset": 13,
+      "released": 0,
+      "pressed": 5
+    },
+    "left": {
+      "kind": "value",
+      "offset": 13,
+      "released": 0,
+      "pressed": 7
+    }
+  },
+  "options": {
+    "rate_hz": 60,
+    "deadzone": 6
+  }
+}
